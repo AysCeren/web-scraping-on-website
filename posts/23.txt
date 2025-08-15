@@ -1,0 +1,4 @@
+
+                    Company Name: virtusaconsultingservicespvt.ltd.
+                    Required Skills: ['pythonautomationtesting', 'selenium/uftproficiency', 'mainframeautomationtools', 'alm', 'testmanagement', 'defecttracking', 'qa', 'jira']
+                    

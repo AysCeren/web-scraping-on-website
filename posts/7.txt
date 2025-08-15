@@ -1,0 +1,4 @@
+
+                    Company Name: accolitedigital
+                    Required Skills: ['pythondevelopment', 'restapidesign', 'fastapiframework', 'sqldatabasemanagement', 'datasecuritypractices', 'docker', 'postgresql', 'systemarchitect', 'javadeveloper', 'django']
+                    

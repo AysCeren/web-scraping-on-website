@@ -1,0 +1,4 @@
+
+                    Company Name: HeadhuntersincconsultancyPrivateLimited
+                    Required Skills: ['hive', 'c', 'sql', 'java', 'linux', 'hadoop', 'bigdata', 'c#', 'globaldelivery', 'python', 'edi', 'hl7', '.net', 'unix']
+                    

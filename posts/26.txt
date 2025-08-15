@@ -1,0 +1,4 @@
+
+                    Company Name: SYNECHRON
+                    Required Skills: ['advancedpythonprogramming', 'restapidevelopment', 'oopandsoaprinciples', 'versioncontrol(git)', 'softwarerequirements', 'artificialintelligence', 'sql', 'security', 'mobile', 'nosql']
+                    

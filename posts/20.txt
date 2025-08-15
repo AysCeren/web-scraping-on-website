@@ -1,0 +1,4 @@
+
+                    Company Name: SYNECHRON
+                    Required Skills: ['pythoncore', 'sqlalchemy/orm', 'multiprocessing/multithreading', 'artificialintelligence', 'shellscripting', 'rest', 'gtp', 'mobile']
+                    

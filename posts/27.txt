@@ -1,0 +1,4 @@
+
+                    Company Name: SEVENCONSULTANCY
+                    Required Skills: ['rest', 'python', 'webdeveloper', 'storage', 'softwaredeveloper']
+                    

@@ -1,0 +1,4 @@
+
+                    Company Name: pando
+                    Required Skills: ['pythondevelopment', 'djangoframework', 'sqldatabasedesign', 'dataprocessingpipelines', 'performanceoptimization', 'storage', 'systemarchitecture']
+                    

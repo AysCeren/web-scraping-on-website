@@ -1,0 +1,4 @@
+
+                    Company Name: Hotelogix
+                    Required Skills: ['pythoncoding', 'webapplicationdevelopment', 'mvcarchitecture', 'apidevelopment', 'databasedesign', 'html5', 'storage', 'javascript', 'security', 'django', 'git', 'testingtools', 'debugging']
+                    

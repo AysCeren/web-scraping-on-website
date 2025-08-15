@@ -1,0 +1,4 @@
+
+                    Company Name: SYNECHRON
+                    Required Skills: ['pythoncoreprogramming', 'datamanipulationlibraries', 'databaseinteraction', 'webframeworkdevelopment', 'multithreadingconcepts', 'informationtechnology', 'softwarerequirements', 'sql', 'databasemanagement', 'shellscripting', 'rest', 'gtp', 'django']
+                    

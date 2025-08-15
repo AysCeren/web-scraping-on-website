@@ -1,0 +1,4 @@
+
+                    Company Name: NLivenTechnologiesPvt.Ltd.
+                    Required Skills: ['rest', 'python', 'html5', 'javascript', 'jquery', 'nosql', 'security', 'django', 'git', 'oops', 'mysql']
+                    

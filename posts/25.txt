@@ -1,0 +1,4 @@
+
+                    Company Name: ORACLE
+                    Required Skills: ['pythondevelopment', 'softwarearchitecture', 'agilemethodologies', 'webframeworks', 'problemsolving', 'css', 'softwareengineering', 'html', 'oracle', 'javascript', 'git', 'debugging', 'cloudcomputing', 'django']
+                    

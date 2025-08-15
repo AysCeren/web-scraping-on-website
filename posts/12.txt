@@ -1,0 +1,4 @@
+
+                    Company Name: magnarustechnologiesprivatelimited
+                    Required Skills: ['imageprocessing', 'python', 'c', 'cprogramming', 'operatingsystem', 'teamplayer', 'database', 'mysql', 'unix']
+                    

@@ -1,0 +1,4 @@
+
+                    Company Name: IQVIA
+                    Required Skills: ['dataanalysis', 'pl/sqlproficiency', 'machinelearning', 'css', 'html', 'sas', 'logicalthinking']
+                    

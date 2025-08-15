@@ -1,0 +1,4 @@
+
+                    Company Name: IQVIA
+                    Required Skills: ['fullstackdevelopment', 'pythonprogramming', 'scalablearchitecture', 'dataprocessingpipelines', 'cloudplatforms', 'c', 'orchestration', 'docker', 'sql', 'security', 'git', 'systemarchitecture']
+                    
